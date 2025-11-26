@@ -28,14 +28,12 @@ fulladder u4(S[3], Cout, X[3], Y[3], w3);
 endmodule
 ```
 ## RTL VIEW:
-```
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6f203f02-6142-41dc-93bb-946e193534d7" />
 
-```
 ## RUN TIME SIMULATION:
-```
+
 <img width="1919" height="1079" alt="Screenshot 2025-11-26 190734" src="https://github.com/user-attachments/assets/62f0c9d4-a415-494f-bd12-5ac31554c360" />
 
-```
+
 # RESULT:
 THE VERILOG CODE IS SUCCESSFULLY EXECUTED.
